@@ -30,3 +30,18 @@ section {
   background-color: silver;
   border-radius: 5px;
 }
+
+.estilo-content {
+  display: flex;
+  align-items: flex-start;
+}
+
+.estilo-content img {
+  margin-left: 300px;
+  width: 1000px;
+  border-radius: 70px;
+}
+
+p {
+  text-indent: 20px;
+}
