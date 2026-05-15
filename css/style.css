@@ -72,3 +72,22 @@ iframe {
   border-radius: 10px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }
+
+.fotos-personagens {
+  display: block;
+  margin: 20px auto;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  width: 50%;
+}
+
+a[href="central.html"],
+a[href="silk-song.html"],
+a[href="trailers.html"],
+a[href="personagens.html"] {
+  color: #dfb80e;
+  text-decoration: none;
+  margin: 15px;
+  font-weight: bold;
+}
