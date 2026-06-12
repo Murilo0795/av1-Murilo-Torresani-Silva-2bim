@@ -85,7 +85,8 @@ iframe {
 a[href="central.html"],
 a[href="silk-song.html"],
 a[href="trailers.html"],
-a[href="personagens.html"] {
+a[href="personagens.html"],
+a[href="contato.html"] {
   color: #dfb80e;
   text-decoration: none;
   margin: 15px;
